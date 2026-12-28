@@ -1,6 +1,6 @@
 Schedule probe ran successfully.
 Event: schedule
-Beijing time: 2026-12-28 14:05:49 CST
-UTC time: 2026-12-28 06:05:49 UTC
-Run ID: 52236601125
-Run URL: https://github.com/Czy123456-Hub/automation_EI_report/actions/runs/52236601125
+Beijing time: 2026-12-29 00:26:10 CST
+UTC time: 2026-12-28 16:26:10 UTC
+Run ID: 52336529457
+Run URL: https://github.com/Czy123456-Hub/automation_EI_report/actions/runs/52336529457
